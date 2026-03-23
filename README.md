@@ -2,7 +2,7 @@
 # 📊 Sistema de Gestão de Projetos e Gastos
 Este projeto é uma plataforma de controle financeiro  para gerenciamento de projetos, desenvolvido como parte do meu portfólio. Ele foi projetado para oferecer uma visão clara da saúde financeira de cada empreendimento, desde o orçamento inicial até o custo final que será repassado ao cliente.
 
-Esta hospedado em: https://sistema-gestao-projetos-ppqz.onrender.com/projetos
+Esta hospedado em: https://portfolio-gestao-projetos.alwaysdata.net
 
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/LuanReis7474/sistema-gestao-projetos/test.yml?branch=main&style=for-the-badge&logo=github&label=Build%20Status)
 ![Laravel Version](https://img.shields.io/badge/Laravel-12.0-FF2D20?style=for-the-badge&logo=laravel)
