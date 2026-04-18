@@ -1,6 +1,6 @@
 
 # 📊 Sistema de Gestão de Projetos e Gastos
-Este projeto é uma plataforma de controle financeiro  para gerenciamento de projetos, desenvolvido como parte do meu portfólio. Ele foi projetado para oferecer uma visão clara da saúde financeira de cada empreendimento, desde o orçamento inicial até o custo final que será repassado ao cliente.
+Este projeto é uma plataforma de controle financeiro  para gerenciamento de projetos, desenvolvido como parte do meu portfólio. Ele foi projetado para oferecer uma visão clara da saúde financeira de cada empreendimento, desde o orçamento inicial até o custo final que será repassado ao cliente. Para fins de demonstração, isolei esses dados ao associá-los, no banco de dados, à sessão ativa do navegador garantindo que cada sessão visualize apenas suas próprias entidades. 
 
 Esta hospedado em: https://portfolio-gestao-projetos.alwaysdata.net
 
