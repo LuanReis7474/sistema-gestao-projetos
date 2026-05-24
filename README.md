@@ -8,8 +8,11 @@ Esta hospedado em: https://portfolio-gestao-projetos.alwaysdata.net
 ![Laravel Version](https://img.shields.io/badge/Laravel-12.0-FF2D20?style=for-the-badge&logo=laravel)
 ![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php)
 
+Diagrama de classes do projeto:
+
 <img width="5622" height="3424" alt="mermaid-diagram (4)" src="https://github.com/user-attachments/assets/df5e39a2-c633-4cb5-9f15-4455d0a13442" />
 
+Diagrama de sequência do fluxo de cadastrar um gasto no sistema:
 <img width="5380" height="2630" alt="mermaid-diagram (7)" src="https://github.com/user-attachments/assets/0e00bdba-5fa0-478e-aaba-a8eab4f6df42" />
 
 
