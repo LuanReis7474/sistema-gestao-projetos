@@ -13,7 +13,8 @@ Diagrama de classes do projeto:
 
 
 Diagrama de sequência do fluxo de cadastrar um gasto no sistema:
-<img width="5380" height="2630" alt="mermaid-diagram (7)" src="https://github.com/user-attachments/assets/0e00bdba-5fa0-478e-aaba-a8eab4f6df42" />
+<img width="3120" height="2004" alt="b9f904a0-5901-11f1-b72c-2d6300d5e388" src="https://github.com/user-attachments/assets/d3ab7656-671c-4ecb-b192-3d350a2ea3a0" />
+
 
 
 
